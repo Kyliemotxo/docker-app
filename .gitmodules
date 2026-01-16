@@ -1,0 +1,6 @@
+[submodule "docker-app/apache/TSTWEB"]
+	path = docker-app/apache/TSTWEB
+	url = https://github.com/Kyliemotxo/TSTWEB
+[submodule "docker-app/TSTWEB"]
+	path = docker-app/TSTWEB
+	url = https://github.com/Kyliemotxo/TSTWEB
